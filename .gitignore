@@ -1,0 +1,25 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment & Editor Files
+.env
+.env.*
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local Design Specification (kept locally, not pushed)
+DESIGN.md
+.vercel/
+
+# Test & Coverage Artifacts
+coverage/
+*.tsbuildinfo
